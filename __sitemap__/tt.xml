@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="/__sitemap__/style.xsl"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://necjar.com/tt</loc>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" href="https://necjar.com/" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/anna</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/anna" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/anna" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/anna" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/anna" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/arntaj</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/arntaj" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/arntaj" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/arntaj" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/arntaj" hreflang="ru" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/artifacts</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/artifacts" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/artifacts" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/artifacts" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/artifacts" hreflang="ru" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/battles</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/battles" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/battles" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/battles" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/battles" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/birds</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/birds" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/birds" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/birds" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/birds" hreflang="ru" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/bugs</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/bugs" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/bugs" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/bugs" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/bugs" hreflang="ru" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/bulletproof_coat</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/bulletproof_coat" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/bulletproof_coat" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/bulletproof_coat" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/bulletproof_coat" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/colors</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/colors" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/colors" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/colors" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/colors" hreflang="ru" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/dark_kadae</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/dark_kadae" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/dark_kadae" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/dark_kadae" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/dark_kadae" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/dead_king</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/dead_king" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/dead_king" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/dead_king" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/dead_king" hreflang="ru" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/empty</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/empty" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/empty" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/empty" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/empty" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/front_toward_enemy</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/front_toward_enemy" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/front_toward_enemy" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/front_toward_enemy" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/front_toward_enemy" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/goslings_room</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/goslings_room" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/goslings_room" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/goslings_room" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/goslings_room" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/grok</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/grok" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/grok" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/grok" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/grok" hreflang="ru" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/head_held_high</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/head_held_high" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/head_held_high" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/head_held_high" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/head_held_high" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/kadae</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/kadae" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/kadae" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/kadae" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/kadae" hreflang="en" />
+        <image:image>
+            <image:loc>https://www.webdesignawards.io/badges/2025/winner_2025.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.webdesignawards.io/badges/2026/best_of_entertainment_2026.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.webdesignawards.io/badges/2026/best_of_media_2026.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.webdesignawards.io/badges/2026/best_of_gaming_2026.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/kair</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/kair" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/kair" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/kair" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/kair" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/minerals</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/minerals" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/minerals" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/minerals" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/minerals" hreflang="ru" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/musetta</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/musetta" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/musetta" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/musetta" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/musetta" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/necjar</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/necjar" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/necjar" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/necjar" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/necjar" hreflang="tt" />
+        <image:image>
+            <image:loc>https://www.webdesignawards.io/badges/2025/winner_2025.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.webdesignawards.io/badges/2026/best_of_entertainment_2026.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.webdesignawards.io/badges/2026/best_of_media_2026.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.webdesignawards.io/badges/2026/best_of_gaming_2026.webp</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/necromancer</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/necromancer" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/necromancer" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/necromancer" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/necromancer" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/nectar_autodrome</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/nectar_autodrome" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/nectar_autodrome" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/nectar_autodrome" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/nectar_autodrome" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/nectar_car_assessment_program</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/nectar_car_assessment_program" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/nectar_car_assessment_program" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/nectar_car_assessment_program" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/nectar_car_assessment_program" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/nectar_city</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/nectar_city" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/nectar_city" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/nectar_city" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/nectar_city" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/nectar_exchange</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/nectar_exchange" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/nectar_exchange" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/nectar_exchange" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/nectar_exchange" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/nectar_wind_tunnel</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/nectar_wind_tunnel" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/nectar_wind_tunnel" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/nectar_wind_tunnel" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/nectar_wind_tunnel" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/perks</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/perks" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/perks" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/perks" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/perks" hreflang="ru" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/qings_and_kueens</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/qings_and_kueens" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/qings_and_kueens" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/qings_and_kueens" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/qings_and_kueens" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/remington_870</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/remington_870" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/remington_870" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/remington_870" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/remington_870" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/reptiloids</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/reptiloids" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/reptiloids" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/reptiloids" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/reptiloids" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/tamara_amaga</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/tamara_amaga" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tamara_amaga" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/tamara_amaga" hreflang="ru" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/tamara_amaga" hreflang="tt" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/tispe</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/tispe" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tispe" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/tispe" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/tispe" hreflang="ru" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/travis_traveler</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/travis_traveler" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/travis_traveler" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/travis_traveler" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/travis_traveler" hreflang="ru" />
+    </url>
+    <url>
+        <loc>https://necjar.com/tt/birds/marsh_wren</loc>
+        <xhtml:link rel="alternate" href="https://necjar.com/birds/marsh_wren" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://necjar.com/birds/marsh_wren" hreflang="en" />
+        <xhtml:link rel="alternate" href="https://necjar.com/tt/birds/marsh_wren" hreflang="tt" />
+        <xhtml:link rel="alternate" href="https://necjar.com/ru/birds/marsh_wren" hreflang="ru" />
+    </url>
+</urlset>
+<!-- XML Sitemap generated by @nuxtjs/sitemap v7.6.0 at 2026-12-06T18:31:26.520Z -->
